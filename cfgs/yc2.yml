@@ -59,7 +59,7 @@ caption_loss_coef: 2
 giou_loss_coef: 4
 bbox_loss_coef: 0
 cls_loss_coef: 2
-count_loss_coef: 1 #0.5
+count_loss_coef: 0.5
 max_eseq_length: 20
 lloss_cross_entropy: 0
 lloss_focal_loss: 0
