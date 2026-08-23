@@ -66,6 +66,6 @@ lloss_focal_loss: 0
 lloss_gau_mask: 1
 
 contrastive_loss_start_coef: 1
-concept_loss_coef: 0
+concept_loss_coef: 0.5
 ctca_loss_coef: 0.5
 osl_coef: 0.5
