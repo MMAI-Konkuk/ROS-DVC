@@ -221,6 +221,7 @@ def evaluate(model, memory_bank, criterion, postprocessors, loader, dvc_json_pat
                           gt_filenames=opt.gt_file_for_eval,
                           para_gt_filenames=opt.gt_file_for_para_eval,
                           alpha=alpha,
+                          rerank=(opt.count_loss_coef > 0),
                           dvc_eval_version=dvc_eval_version
                           )
 
