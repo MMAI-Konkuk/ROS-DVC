@@ -49,6 +49,19 @@ sh  train_yc2.sh
 sh  eval_yc2.sh
 ```
 
+## Citation
+If you find this repo helpful, please consider citing:
+```
+@InProceedings{Baek_2026_CVPR,
+    author    = {Baek, Seung Hyup and Lee, Jimin and Lee, Hyeongkeun and Cho, Jae Won},
+    title     = {Stay in your Lane: Role Specific Queries with Overlap Suppression Loss for Dense Video Captioning},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2026},
+    pages     = {3432-3442}
+}
+```
+
 ## Acknowledgement
 
 The implementation of Deformable Transformer is mainly based on [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR). 
